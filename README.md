@@ -25,6 +25,17 @@
 
 Sayfada exe dosyası yoksa aşağıdaki Python yolunu kullan.
 
+### Windows uyarı verirse
+
+Exe dijital olarak imzalı olmadığı için Windows ya da tarayıcın onu tanımayabilir. Dosyayı yalnızca bu deponun sürüm sayfasından indirdiysen devam et.
+
+- **Tarayıcı indirmeyi engellerse (Edge):** İndirilenler listesinde dosyanın yanındaki **…** → **Sakla** → **Daha fazla göster** → **Yine de sakla**.
+- **"Windows kişisel bilgisayarınızı korudu" ekranı:** **Ek bilgi** → **Yine de çalıştır**.
+- **"Yine de çalıştır" görünmüyorsa:** Dosyaya sağ tıkla → **Özellikler** → en altta **Engellemeyi kaldır** kutusunu işaretle → **Tamam**.
+- **Yine açılmıyorsa** (Akıllı Uygulama Denetimi ya da antivirüs engelliyorsa): Güvenlik korumalarını kapatma; aşağıdaki Python yolunu kullan.
+
+Uygulama internete bağlanmaz, güvenlik duvarında izin vermen gerekmez.
+
 ### Python ile çalıştırma
 
 1. **Python'u kur.** [python.org/downloads](https://www.python.org/downloads/) adresinden güncel sürümü indirip kur. Ek paket gerekmez.
@@ -68,6 +79,17 @@ A desktop app that helps students memorise the elements of the periodic table an
 3. Double-click the file. If you see "Windows protected your PC", choose **More info** → **Run anyway**. The warning appears because the file is not digitally signed.
 
 If there is no exe on that page, use the Python method below.
+
+### If Windows shows a warning
+
+The exe is not digitally signed, so Windows or your browser may not recognise it. Continue only if you downloaded it from this repository's release page.
+
+- **The browser blocks the download (Edge):** In the downloads list, click **…** next to the file → **Keep** → **Show more** → **Keep anyway**.
+- **"Windows protected your PC" screen:** **More info** → **Run anyway**.
+- **There is no "Run anyway":** Right-click the file → **Properties** → tick **Unblock** at the bottom → **OK**.
+- **It still will not open** (blocked by Smart App Control or an antivirus): Do not turn off your protection; use the Python method below.
+
+The app does not connect to the internet, so no firewall permission is needed.
 
 ### Running with Python
 

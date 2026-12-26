@@ -8,3 +8,6 @@ settings.json
 
 # Python'un geçici dosyaları
 __pycache__/
+
+# Exe derlemesi
+dist/

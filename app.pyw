@@ -13,7 +13,9 @@ from study import (Gecmis, SoruSirasi, ayarlari_oku, ayarlari_yaz, cevabi_kontro
                      elementleri_sec)
 from theme import YAZI_TIPI, Anahtar, Gorunum, SembolKarti, karistir, yavasla
 
-GECMIS_YOLU = Path(__file__).resolve().parent / "history.json"
+# Exe içinde __file__ her kapanışta silinen geçici klasörü gösterir.
+_PROGRAM = sys.executable if getattr(sys, "frozen", False) else __file__
+GECMIS_YOLU = Path(_PROGRAM).resolve().parent / "history.json"
 
 DOGRU_BEKLEME_MS = 900
 ALANLAR = ("ad", "grup", "periyot", "cesit")

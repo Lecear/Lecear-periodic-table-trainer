@@ -17,7 +17,15 @@
 - Bildiğin ve bilemediğin elementleri gösteren geçmiş
 - Türkçe ve İngilizce, açık ve karanlık tema
 
-### Kurulum
+### Kurulum (Windows, Python gerekmez)
+
+1. [Son sürüm sayfasından](https://github.com/Lecear/Lecear-periodic-table-trainer/releases/latest) `PeriodicTableTrainer.exe` dosyasını indir.
+2. Dosyayı kendine ait bir klasöre koy (ör. Belgeler içinde yeni bir klasör). Geçmişin ve ayarların bu klasöre kaydedilir.
+3. Dosyaya çift tıkla. "Windows kişisel bilgisayarınızı korudu" uyarısı çıkarsa **Ek bilgi** → **Yine de çalıştır** seç. Uyarı, dosya dijital olarak imzalı olmadığı için çıkar.
+
+Sayfada exe dosyası yoksa aşağıdaki Python yolunu kullan.
+
+### Python ile çalıştırma
 
 1. **Python'u kur.** [python.org/downloads](https://www.python.org/downloads/) adresinden güncel sürümü indirip kur. Ek paket gerekmez.
 2. **Uygulamayı indir.** Bu sayfanın üstündeki yeşil **Code** düğmesine bas, **Download ZIP** seçeneğine tıkla.
@@ -36,7 +44,7 @@ git clone https://github.com/Lecear/Lecear-periodic-table-trainer.git
 - **Çift tıklayınca açılmıyor:** ZIP dosyasını ayıkladığından emin ol. PowerShell'i açıp `py install default` komutunu çalıştır, sonra tekrar dene.
 - **Hata mesajını görmek için:** Uygulama klasöründe PowerShell açıp `py app.pyw` komutunu çalıştır.
 
-Uygulama yalnızca Windows'ta denenmiştir. Geçmişin ve ayarların kendi bilgisayarında, uygulama klasöründe saklanır.
+Uygulama yalnızca Windows'ta denenmiştir. Geçmişin ve ayarların kendi bilgisayarında, exe'nin veya `app.pyw` dosyasının bulunduğu klasörde saklanır.
 
 ---
 
@@ -53,7 +61,15 @@ A desktop app that helps students memorise the elements of the periodic table an
 - A history of the elements you knew and did not know
 - Turkish and English, light and dark themes
 
-### Installation
+### Installation (Windows, no Python needed)
+
+1. Download `PeriodicTableTrainer.exe` from the [latest release page](https://github.com/Lecear/Lecear-periodic-table-trainer/releases/latest).
+2. Put the file in a folder of its own (for example a new folder in Documents). Your history and settings are saved there.
+3. Double-click the file. If you see "Windows protected your PC", choose **More info** → **Run anyway**. The warning appears because the file is not digitally signed.
+
+If there is no exe on that page, use the Python method below.
+
+### Running with Python
 
 1. **Install Python.** Download and install the latest version from [python.org/downloads](https://www.python.org/downloads/). No extra packages are needed.
 2. **Download the app.** Click the green **Code** button at the top of this page, then **Download ZIP**.
@@ -72,4 +88,4 @@ git clone https://github.com/Lecear/Lecear-periodic-table-trainer.git
 - **Nothing happens on double-click:** Make sure you extracted the ZIP file. Open PowerShell, run `py install default`, then try again.
 - **To see the error message:** Open PowerShell in the app folder and run `py app.pyw`.
 
-The app has only been tested on Windows. Your history and settings are stored on your own computer, in the app folder.
+The app has only been tested on Windows. Your history and settings are stored on your own computer, in the folder that holds the exe or `app.pyw`.

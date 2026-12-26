@@ -1,0 +1,10 @@
+# Kişisel çalışma geçmişi
+history.json
+history.tmp
+history.corrupt-*.json
+
+# Kişisel ayarlar
+settings.json
+
+# Python'un geçici dosyaları
+__pycache__/
